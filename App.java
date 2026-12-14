@@ -1,4 +1,5 @@
 public class App{
- public static void main(String[] args) {
-   System.out.println("test sucessfull");
- }} 
+  public static void main(String[] args) {
+    System.out.println("Java Application Running Succefully");
+  }
+}
